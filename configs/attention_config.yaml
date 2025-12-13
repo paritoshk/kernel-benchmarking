@@ -1,0 +1,44 @@
+# Attention Benchmark Configuration
+# Tests different implementations across various configurations
+
+# Sequence lengths to test (powers of 2 for memory alignment)
+seq_lengths:
+  - 512
+  - 1024
+  - 2048
+  - 4096
+  - 8192
+  - 16384  # Long context where Flash Attention shines
+
+# Batch sizes
+batch_sizes:
+  - 1
+  - 4
+  - 8
+  - 16
+
+# Attention head dimensions
+head_dims:
+  - 64
+  - 128
+
+# Number of attention heads
+num_heads:
+  - 8
+  - 16
+  - 32
+
+# Data types to test
+dtypes:
+  - float16
+  - bfloat16
+
+# Benchmark settings
+warmup_runs: 10
+benchmark_runs: 100
+
+# Implementations to test
+implementations:
+  - standard_pytorch    # Manual Q@K.T -> softmax -> @V
+  - sdpa               # F.scaled_dot_product_attention
+  - flash_attention_2  # flash-attn package
