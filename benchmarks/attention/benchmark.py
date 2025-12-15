@@ -9,6 +9,17 @@ from ..base import BaseBenchmark
 from .standard_pytorch import standard_attention
 from .sdpa import sdpa_attention
 from .flash_attention import flash_attention_2, is_flash_attn_available
+from .triton_flash_attn import triton_flash_attention
+
+
+def is_triton_available() -> bool:
+    """Check if Triton is available."""
+    try:
+        import triton  # noqa: F401
+
+        return True
+    except ImportError:
+        return False
 
 
 class AttentionBenchmark(BaseBenchmark):
@@ -47,6 +58,10 @@ class AttentionBenchmark(BaseBenchmark):
             ),
             "sdpa": lambda q, k, v: sdpa_attention(q, k, v, causal=self.causal),
         }
+
+        # Add Triton Flash Attention (custom kernel)
+        if is_triton_available() and not self.causal:
+            impls["triton_flash_attn"] = lambda q, k, v: triton_flash_attention(q, k, v)
 
         if is_flash_attn_available():
             impls["flash_attention_2"] = lambda q, k, v: flash_attention_2(
