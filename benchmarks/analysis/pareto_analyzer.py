@@ -1,7 +1,7 @@
 """
 Pareto frontier analysis for kernel benchmarks.
 
-Applies multi-objective optimization concepts (like SAE's L0-MSE Pareto frontier)
+Applies multi-objective optimization concepts
 to analyze throughput-memory and latency-precision trade-offs.
 """
 
@@ -30,8 +30,8 @@ def compute_pareto_frontier(
     """
     Compute the Pareto frontier from a set of benchmark results.
 
-    Inspired by SAE Pareto plots (L0 vs MSE): we find implementations
-    that are not dominated by any other on the throughput-memory trade-off.
+    Finds implementations
+    implementations not dominated by any other on the trade-off.
 
     Args:
         points: List of (implementation, config_name, objective1, objective2)

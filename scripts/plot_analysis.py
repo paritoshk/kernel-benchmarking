@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
-SAE-inspired visualization for kernel analysis.
+Kernel performance visualization.
 
-Generates Pareto frontier plots, sparsity histograms, and scaling heatmaps
-using methodologies inspired by Sparse Autoencoder research.
+Generates Pareto frontier plots, efficiency histograms, and scaling heatmaps.
 """
 
 import argparse
@@ -24,7 +23,7 @@ from benchmarks.analysis import (
 
 
 def set_style():
-    """Set consistent plot styling matching SAE paper aesthetics."""
+    """Set consistent plot styling."""
     sns.set_theme(style="whitegrid", palette="deep")
     plt.rcParams["figure.figsize"] = (12, 8)
     plt.rcParams["font.size"] = 11
@@ -47,7 +46,6 @@ def plot_pareto_frontier(
     """
     Plot Pareto frontier for throughput-memory trade-off.
 
-    Inspired by SAE L0 vs MSE Pareto plots (OpenAI SAE Paper Fig. 2a).
     Shows which implementations are Pareto-optimal.
     """
     fig, ax = plt.subplots(figsize=(12, 8))
@@ -120,7 +118,7 @@ def plot_pareto_frontier(
     ax.set_xlabel("Throughput (TFLOPS) →", fontsize=12)
     ax.set_ylabel("Memory (GB) ↓", fontsize=12)
     ax.set_title(
-        "Kernel Performance Pareto Frontier\n(inspired by SAE L0 vs MSE analysis)",
+        "Kernel Performance: Throughput vs Memory",
         fontsize=14,
     )
 
@@ -176,7 +174,6 @@ def plot_scaling_heatmap(
     """
     Plot joint scaling heatmap.
 
-    Inspired by SAE joint scaling law heatmaps (n x k grids).
     Shows performance across configuration dimensions.
     """
     implementations = df["implementation"].unique()
@@ -215,7 +212,7 @@ def plot_scaling_heatmap(
             ax.set_title(f"{impl}")
 
     fig.suptitle(
-        "Joint Scaling Heatmap\n(inspired by SAE n×k scaling analysis)",
+        "Throughput Scaling: Sequence Length × Batch Size",
         fontsize=14,
     )
     plt.tight_layout()
@@ -233,7 +230,6 @@ def plot_efficiency_distribution(
     """
     Plot efficiency distribution histogram.
 
-    Inspired by SAE L0 distribution plots showing sparsity patterns.
     Shows distribution of hardware utilization efficiency.
     """
     fig, ax = plt.subplots(figsize=(12, 6))
@@ -262,8 +258,7 @@ def plot_efficiency_distribution(
     ax.set_xlabel("Efficiency (% of H100 Peak)")
     ax.set_ylabel("Frequency")
     ax.set_title(
-        "Hardware Efficiency Distribution\n"
-        "(inspired by SAE activation sparsity analysis)",
+        "Hardware Efficiency Distribution",
         fontsize=14,
     )
     ax.legend()
@@ -354,7 +349,7 @@ def plot_speedup_comparison(
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Generate SAE-inspired kernel analysis visualizations"
+        description="Generate kernel analysis visualizations"
     )
     parser.add_argument(
         "--results-dir",
@@ -377,7 +372,7 @@ def main():
     set_style()
 
     print("=" * 60)
-    print("SAE-Inspired Kernel Analysis Visualizations")
+    print("Kernel Analysis Visualizations")
     print("=" * 60)
 
     # Load attention results

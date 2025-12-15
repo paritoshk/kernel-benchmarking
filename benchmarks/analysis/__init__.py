@@ -1,8 +1,7 @@
 """
-SAE-inspired kernel analysis module.
+Kernel analysis module.
 
-Provides sparse feature analysis, similarity metrics, and Pareto frontier computation
-for kernel benchmark comparison - applying SAE methodologies without actual SAEs.
+Sparse feature analysis, similarity metrics, and Pareto frontier computation.
 """
 
 from .sparse_features import (
