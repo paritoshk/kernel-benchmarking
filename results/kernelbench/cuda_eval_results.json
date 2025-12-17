@@ -1,0 +1,1922 @@
+{
+    "1": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 19.8,
+            "runtime_stats": {
+                "mean": 19.8,
+                "std": 0.00392,
+                "min": 19.7,
+                "max": 19.8,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "2": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 19.7,
+            "runtime_stats": {
+                "mean": 19.7,
+                "std": 0.00603,
+                "min": 19.7,
+                "max": 19.8,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "3": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 8.35,
+            "runtime_stats": {
+                "mean": 8.35,
+                "std": 0.101,
+                "min": 8.28,
+                "max": 9.13,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "4": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 165.0,
+            "runtime_stats": {
+                "mean": 165.0,
+                "std": 0.333,
+                "min": 164.0,
+                "max": 166.0,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "5": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 7.25,
+            "runtime_stats": {
+                "mean": 7.25,
+                "std": 0.00346,
+                "min": 7.25,
+                "max": 7.27,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "6": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 24.2,
+            "runtime_stats": {
+                "mean": 24.2,
+                "std": 0.00469,
+                "min": 24.2,
+                "max": 24.2,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "7": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 23.0,
+            "runtime_stats": {
+                "mean": 23.0,
+                "std": 0.00487,
+                "min": 23.0,
+                "max": 23.0,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "8": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 8.04,
+            "runtime_stats": {
+                "mean": 8.04,
+                "std": 0.126,
+                "min": 7.87,
+                "max": 8.62,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "9": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 5.68,
+            "runtime_stats": {
+                "mean": 5.68,
+                "std": 0.0166,
+                "min": 5.64,
+                "max": 5.77,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "10": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 12.3,
+            "runtime_stats": {
+                "mean": 12.3,
+                "std": 0.00344,
+                "min": 12.3,
+                "max": 12.4,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "11": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 104.0,
+            "runtime_stats": {
+                "mean": 104.0,
+                "std": 0.0267,
+                "min": 104.0,
+                "max": 104.0,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "12": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 0.15,
+            "runtime_stats": {
+                "mean": 0.15,
+                "std": 0.00553,
+                "min": 0.145,
+                "max": 0.168,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "13": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "69.403381",
+                    "74.138489",
+                    "67.986328",
+                    "67.416199",
+                    "66.301697"
+                ],
+                "avg_difference": [
+                    "5.385856",
+                    "5.467203",
+                    "5.371125",
+                    "5.522736",
+                    "5.374077"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "14": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 8.14,
+            "runtime_stats": {
+                "mean": 8.14,
+                "std": 0.00409,
+                "min": 8.13,
+                "max": 8.16,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "15": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 9.88,
+            "runtime_stats": {
+                "mean": 9.88,
+                "std": 0.0332,
+                "min": 9.82,
+                "max": 9.99,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "16": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 19.8,
+            "runtime_stats": {
+                "mean": 19.8,
+                "std": 0.0277,
+                "min": 19.8,
+                "max": 20.0,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "17": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": 31.4,
+            "runtime_stats": {
+                "mean": 31.4,
+                "std": 0.0154,
+                "min": 31.4,
+                "max": 31.5,
+                "num_trials": 100,
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            }
+        }
+    ],
+    "18": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "compilation_error_name": "builtins.RuntimeError",
+                "compilation_error": "Error building extension 'matmul_op'"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "19": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "20": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "21": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "22": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "23": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "24": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "25": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "26": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "27": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "28": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "29": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "30": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "31": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "32": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "33": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "34": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "compilation_error_name": "builtins.RuntimeError",
+                "compilation_error": "Error building extension 'instance_norm'"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "35": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "36": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "compilation_error_name": "builtins.RuntimeError",
+                "compilation_error": "Error building extension 'rms_norm'"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "37": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "38": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "39": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "40": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "41": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "42": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "43": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "44": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.481463",
+                    "0.474477",
+                    "0.472257",
+                    "0.477252",
+                    "0.488971"
+                ],
+                "avg_difference": [
+                    "0.000019",
+                    "0.000019",
+                    "0.000019",
+                    "0.000019",
+                    "0.000019"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "45": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "cuda_error": "CUDA Error: CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+                "cuda_error_name": "torch.AcceleratorError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "46": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.545888",
+                    "0.592694",
+                    "0.537282",
+                    "0.555708",
+                    "0.525070"
+                ],
+                "avg_difference": [
+                    "0.006483",
+                    "0.006483",
+                    "0.006483",
+                    "0.006484",
+                    "0.006482"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "47": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "48": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "49": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "50": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "4.092582",
+                    "4.161374",
+                    "4.000353",
+                    "4.068456",
+                    "3.972258"
+                ],
+                "avg_difference": [
+                    "0.703368",
+                    "0.703312",
+                    "0.703183",
+                    "0.703337",
+                    "0.703306"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "51": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "52": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "mean(): could not infer output dtype. Input dtype must be either a floating point or complex dtype. Got: Long",
+                "runtime_error_name": "builtins.RuntimeError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 767, in run_and_check_correctness\n    avg_diff = torch.mean(torch.abs(output - output_new)).item()\nRuntimeError: mean(): could not infer output dtype. Input dtype must be either a floating point or complex dtype. Got: Long\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "53": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "54": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "The size of tensor a (64) must match the size of tensor b (0) at non-singleton dimension 1",
+                "runtime_error_name": "builtins.RuntimeError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"<string>\", line 173, in forward\nRuntimeError: The size of tensor a (64) must match the size of tensor b (0) at non-singleton dimension 1\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "55": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "CUDA error: invalid configuration argument\nSearch for `cudaErrorInvalidConfiguration' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel er...",
+                "runtime_error_name": "torch.AcceleratorError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 763, in run_and_check_correctness\n    if not torch.allclose(\ntorch.AcceleratorError: CUDA error: invalid configuration argument\nSearch for `cudaErrorInvalidConfiguration' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "56": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "cuda_error": "CUDA Error: CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+                "cuda_error_name": "torch.AcceleratorError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "57": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "other_error": "error: 'NoneType' object is not callable",
+                "other_error_name": "builtins.TypeError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "58": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "147.029907",
+                    "135.158600",
+                    "144.583954",
+                    "132.562469",
+                    "143.511185"
+                ],
+                "avg_difference": [
+                    "22.730829",
+                    "22.728405",
+                    "22.726173",
+                    "22.726570",
+                    "22.730858"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "59": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "16.098577",
+                    "15.763176",
+                    "15.962479",
+                    "16.122915",
+                    "15.894984"
+                ],
+                "avg_difference": [
+                    "2.312942",
+                    "2.312917",
+                    "2.312415",
+                    "2.312793",
+                    "2.312729"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "60": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "cuda_error": "CUDA Error: CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+                "cuda_error_name": "torch.AcceleratorError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "61": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "100.658829",
+                    "97.115135",
+                    "96.448952",
+                    "98.650543",
+                    "102.670601"
+                ],
+                "avg_difference": [
+                    "17.645145",
+                    "17.646397",
+                    "17.644234",
+                    "17.645437",
+                    "17.645876"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "62": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "cuda_error": "CUDA Error: CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+                "cuda_error_name": "torch.AcceleratorError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "63": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "CUDA error: invalid configuration argument\nSearch for `cudaErrorInvalidConfiguration' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel er...",
+                "runtime_error_name": "torch.AcceleratorError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"<string>\", line 174, in forward\ntorch.AcceleratorError: CUDA error: invalid configuration argument\nSearch for `cudaErrorInvalidConfiguration' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "64": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "56.565758",
+                    "54.456268",
+                    "53.000473",
+                    "54.922054",
+                    "54.729488"
+                ],
+                "avg_difference": [
+                    "9.520524",
+                    "9.520665",
+                    "9.520603",
+                    "9.520547",
+                    "9.520361"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "65": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "92.052902",
+                    "92.661049",
+                    "90.771263",
+                    "95.698196",
+                    "90.360725"
+                ],
+                "avg_difference": [
+                    "1.293397",
+                    "1.293066",
+                    "1.292861",
+                    "1.292972",
+                    "1.293042"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "66": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "47.828476",
+                    "47.119308",
+                    "47.424835",
+                    "49.716183",
+                    "49.917332"
+                ],
+                "avg_difference": [
+                    "8.223938",
+                    "8.222658",
+                    "8.221525",
+                    "8.223061",
+                    "8.222651"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "67": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "37.964348",
+                    "38.165649",
+                    "37.947758",
+                    "39.981697",
+                    "39.476974"
+                ],
+                "avg_difference": [
+                    "6.139699",
+                    "6.139768",
+                    "6.139815",
+                    "6.140166",
+                    "6.139805"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "68": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "130.581848",
+                    "138.920151",
+                    "135.045059",
+                    "132.897522",
+                    "134.879791"
+                ],
+                "avg_difference": [
+                    "22.145216",
+                    "22.141672",
+                    "22.141457",
+                    "22.142717",
+                    "22.142080"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "69": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "2.054779",
+                    "2.100142",
+                    "2.078001",
+                    "2.140364",
+                    "2.148535"
+                ],
+                "avg_difference": [
+                    "0.356934",
+                    "0.356927",
+                    "0.356931",
+                    "0.356937",
+                    "0.356927"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "70": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "89.986038",
+                    "90.488937",
+                    "94.257980",
+                    "96.182396",
+                    "90.153168"
+                ],
+                "avg_difference": [
+                    "17.334131",
+                    "17.332731",
+                    "17.333563",
+                    "17.333981",
+                    "17.334766"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "71": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "36.690105",
+                    "38.251656",
+                    "37.089405",
+                    "37.734264",
+                    "37.017395"
+                ],
+                "avg_difference": [
+                    "0.430325",
+                    "0.430152",
+                    "0.430170",
+                    "0.430186",
+                    "0.430260"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "72": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "30.085705",
+                    "29.101763",
+                    "28.798304",
+                    "29.633842",
+                    "30.009888"
+                ],
+                "avg_difference": [
+                    "4.305956",
+                    "4.304453",
+                    "4.303544",
+                    "4.304082",
+                    "4.303497"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "73": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "40.793404",
+                    "40.549149",
+                    "41.926350",
+                    "41.021267",
+                    "40.390617"
+                ],
+                "avg_difference": [
+                    "4.539456",
+                    "4.539427",
+                    "4.538445",
+                    "4.538932",
+                    "4.538887"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "74": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "40.424812",
+                    "41.451904",
+                    "41.450336",
+                    "40.411781",
+                    "41.389462"
+                ],
+                "avg_difference": [
+                    "5.084467",
+                    "5.084270",
+                    "5.083971",
+                    "5.084492",
+                    "5.084626"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "75": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_issue": "Output shape mismatch: Expected torch.Size([16, 64, 257, 766]), got torch.Size([16, 16, 257, 766])",
+                "correctness_issue_name": "correctness_issue"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "76": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "3.797722",
+                    "3.828489",
+                    "3.987299",
+                    "3.716847",
+                    "3.751987"
+                ],
+                "avg_difference": [
+                    "0.533402",
+                    "0.533376",
+                    "0.533403",
+                    "0.533399",
+                    "0.533382"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "77": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "81.257858",
+                    "80.713455",
+                    "82.683960",
+                    "84.230324",
+                    "83.249718"
+                ],
+                "avg_difference": [
+                    "1.600751",
+                    "1.600239",
+                    "1.599648",
+                    "1.599837",
+                    "1.599854"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "78": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "other_error": "error: 'NoneType' object is not callable",
+                "other_error_name": "builtins.TypeError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "79": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "31.083935",
+                    "32.791992",
+                    "30.827707",
+                    "31.454454",
+                    "31.085438"
+                ],
+                "avg_difference": [
+                    "2.092499",
+                    "2.092293",
+                    "2.092075",
+                    "2.092516",
+                    "2.092254"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "80": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "cuda_error": "CUDA Error: CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+                "cuda_error_name": "torch.AcceleratorError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "81": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "cuda_error": "CUDA Error: CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+                "cuda_error_name": "torch.AcceleratorError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "82": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "8.232477",
+                    "8.267483",
+                    "8.189682",
+                    "8.115029",
+                    "8.103118"
+                ],
+                "avg_difference": [
+                    "1.541744",
+                    "1.541711",
+                    "1.541735",
+                    "1.541831",
+                    "1.541708"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "83": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "4.129326",
+                    "4.129386",
+                    "4.129662",
+                    "4.129966",
+                    "4.130435"
+                ],
+                "avg_difference": [
+                    "1.031608",
+                    "1.031693",
+                    "1.031565",
+                    "1.031623",
+                    "1.031557"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "84": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "cuda_error": "CUDA Error: CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+                "cuda_error_name": "torch.AcceleratorError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "85": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "13.505871",
+                    "13.240394",
+                    "13.057022",
+                    "13.641625",
+                    "13.351061"
+                ],
+                "avg_difference": [
+                    "2.076146",
+                    "2.075937",
+                    "2.075971",
+                    "2.076020",
+                    "2.075875"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "86": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "6.679192",
+                    "6.684767",
+                    "6.544197",
+                    "6.470886",
+                    "6.625010"
+                ],
+                "avg_difference": [
+                    "1.012849",
+                    "1.012824",
+                    "1.012861",
+                    "1.012904",
+                    "1.012838"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "87": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "CUDA error: invalid configuration argument\nSearch for `cudaErrorInvalidConfiguration' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel er...",
+                "runtime_error_name": "torch.AcceleratorError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 763, in run_and_check_correctness\n    if not torch.allclose(\ntorch.AcceleratorError: CUDA error: invalid configuration argument\nSearch for `cudaErrorInvalidConfiguration' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "88": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "89": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "90": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "91": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "compilation_error_name": "builtins.RuntimeError",
+                "compilation_error": "Error building extension 'reverse_cumsum'"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "92": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_issue": "Output shape mismatch: Expected torch.Size([32767, 32769]), got torch.Size([32768, 32768])",
+                "correctness_issue_name": "correctness_issue"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "93": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "expected scalar type Bool but found Float",
+                "runtime_error_name": "builtins.RuntimeError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"<string>\", line 140, in forward\nRuntimeError: expected scalar type Bool but found Float\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "94": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "compilation_error_name": "builtins.RuntimeError",
+                "compilation_error": "Error building extension 'mse_loss'"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "95": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "\"nll_loss_forward_reduce_cuda_kernel_2d_index\" not implemented for 'Float'",
+                "runtime_error_name": "builtins.NotImplementedError"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "96": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_issue": "Output shape mismatch: Expected torch.Size([]), got torch.Size([1])",
+                "correctness_issue_name": "correctness_issue"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "98": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "99": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "100": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "cuda_error": "CUDA Error: CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+                "cuda_error_name": "torch.AcceleratorError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ]
+}
