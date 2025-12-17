@@ -9,13 +9,13 @@
 - **Correct**: 49/99 (49%)
 - **Pass Rate**: 49%
 
-### Triton Backend
+### Triton Backend (FIXED)
 - **Model**: Claude Sonnet 4 (`claude-sonnet-4-20250514`)
-- **Problems Evaluated**: 100/100
-- **Compiled**: 0/100 (0%)
-- **Correct**: 0/100 (0%)
-- **Pass Rate**: 0%
-- **Error**: `@jit functions should be defined in a Python file`
+- **Problems Evaluated**: 99/100
+- **Compiled**: 98/99 (99%)
+- **Correct**: 32/99 (32%)
+- **Pass Rate**: 32%
+- **Fix**: Added `backend=triton` flag to eval command
 
 ## Analysis
 
