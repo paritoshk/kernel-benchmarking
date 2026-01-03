@@ -1,0 +1,192 @@
+{
+  "level": 4,
+  "name": "Advanced Kernel Optimization",
+  "description": "Production-grade kernel optimization problems requiring deep understanding of GPU architecture and memory hierarchy",
+  "problems": [
+    {
+      "problem_id": "level_4_001",
+      "name": "Flash Attention Implementation",
+      "category": "attention",
+      "difficulty": "hard",
+      "description": "Implement memory-efficient attention with O(N) memory complexity",
+      "prompt": "Write a Flash Attention implementation in Triton that:\n\n1. Takes Q, K, V tensors with shape [batch, num_heads, seq_len, head_dim]\n2. Uses tiled computation with SRAM blocking to avoid materializing N×N attention matrix\n3. Implements online softmax computation within tiles\n4. Achieves O(N) memory complexity instead of O(N²)\n5. Returns numerically equivalent output to standard attention\n6. Optimized for NVIDIA H100 GPU architecture\n\nRequirements:\n- Block size: 128×128 for optimal SRAM usage\n- Support sequence lengths up to 8192\n- FP16 precision\n- Handle non-divisible dimensions with masking\n\nThe implementation should achieve at least 2× speedup over standard PyTorch attention.",
+      "reference_impl": "benchmarks/attention/flash_attention.py",
+      "baseline_impl": "benchmarks/attention/standard_pytorch.py",
+      "test_configs": [
+        {
+          "name": "small",
+          "batch_size": 1,
+          "num_heads": 8,
+          "seq_len": 512,
+          "head_dim": 64,
+          "dtype": "float16"
+        },
+        {
+          "name": "medium",
+          "batch_size": 2,
+          "num_heads": 8,
+          "seq_len": 2048,
+          "head_dim": 64,
+          "dtype": "float16"
+        },
+        {
+          "name": "large",
+          "batch_size": 4,
+          "num_heads": 16,
+          "seq_len": 4096,
+          "head_dim": 64,
+          "dtype": "float16"
+        }
+      ],
+      "metrics": {
+        "correctness_threshold": 0.001,
+        "speedup_target": 2.0,
+        "memory_reduction_target": 0.5
+      }
+    },
+    {
+      "problem_id": "level_4_002",
+      "name": "Fused Linear-GELU Activation",
+      "category": "fusion",
+      "difficulty": "medium",
+      "description": "Fuse matrix multiplication and GELU activation into single kernel",
+      "prompt": "Write a fused kernel in Triton that computes Y = GELU(X @ W + b) in a single pass:\n\n1. Input X: [batch, seq_len, hidden_dim]\n2. Weight W: [hidden_dim, ffn_dim]\n3. Bias b: [ffn_dim]\n4. Apply GELU activation inline without storing intermediate results\n5. Single kernel launch eliminates memory round-trips\n\nRequirements:\n- Use blocked tiling for efficient memory access\n- Block size: 128×128 for matmul, 256 for activation\n- FP16 computation, FP32 accumulation\n- Minimize HBM accesses\n\nTarget: 1.5× speedup over unfused (matmul + GELU as separate ops).",
+      "reference_impl": "benchmarks/fusion/fused_linear_gelu.py",
+      "baseline_impl": "benchmarks/fusion/unfused_baseline.py",
+      "test_configs": [
+        {
+          "name": "bert_base",
+          "batch_size": 4,
+          "seq_len": 512,
+          "hidden_dim": 768,
+          "ffn_dim": 3072,
+          "dtype": "float16"
+        },
+        {
+          "name": "bert_large",
+          "batch_size": 8,
+          "seq_len": 512,
+          "hidden_dim": 1024,
+          "ffn_dim": 4096,
+          "dtype": "float16"
+        }
+      ],
+      "metrics": {
+        "correctness_threshold": 0.0001,
+        "speedup_target": 1.5,
+        "kernel_launch_reduction": 0.67
+      }
+    },
+    {
+      "problem_id": "level_4_003",
+      "name": "Strided Batched GEMM",
+      "category": "gemm",
+      "difficulty": "medium",
+      "description": "Implement batched matrix multiplication with arbitrary strides",
+      "prompt": "Write a Triton kernel for strided batched GEMM:\n\n1. Compute C[i] = A[i] @ B[i] for all i in batch dimension\n2. Support arbitrary strides (non-contiguous memory layouts)\n3. Use blocked tiling optimized for L2 cache\n4. Block sizes tuned for H100: 128×128×32 (M×N×K)\n5. Handle non-power-of-2 dimensions with proper masking\n\nRequirements:\n- Support batch sizes up to 64\n- Matrix dimensions up to 2048×2048\n- FP16 input/output, FP32 accumulation\n- Achieve >80% of cuBLAS performance\n\nOptimizations:\n- Grouped block ordering for better L2 hits\n- Software pipelining for memory/compute overlap",
+      "reference_impl": "benchmarks/gemm/triton_gemm.py",
+      "baseline_impl": "benchmarks/gemm/pytorch_matmul.py",
+      "test_configs": [
+        {
+          "name": "small_batch",
+          "batch_size": 16,
+          "M": 512,
+          "N": 512,
+          "K": 512,
+          "dtype": "float16"
+        },
+        {
+          "name": "medium_batch",
+          "batch_size": 32,
+          "M": 1024,
+          "N": 1024,
+          "K": 1024,
+          "dtype": "float16"
+        },
+        {
+          "name": "large_batch",
+          "batch_size": 64,
+          "M": 2048,
+          "N": 2048,
+          "K": 512,
+          "dtype": "float16"
+        }
+      ],
+      "metrics": {
+        "correctness_threshold": 0.001,
+        "speedup_target": 1.2,
+        "cublas_performance_ratio": 0.8
+      }
+    },
+    {
+      "problem_id": "level_4_004",
+      "name": "Bandwidth-Optimized LayerNorm",
+      "category": "normalization",
+      "difficulty": "medium",
+      "description": "Implement LayerNorm that maximizes memory bandwidth utilization",
+      "prompt": "Write a bandwidth-efficient LayerNorm kernel in Triton:\n\n1. Compute mean and variance in single pass using Welford's online algorithm\n2. Minimize HBM accesses: read input once, write output once\n3. Utilize SRAM for intermediate statistics accumulation\n4. Input shape: [batch, seq_len, hidden_dim]\n5. Support learnable affine parameters (gamma, beta)\n\nRequirements:\n- Achieve >70% of H100 HBM peak bandwidth (1.4 TB/s out of 2 TB/s)\n- FP32 statistics, FP16 input/output\n- Handle dimensions up to 2048\n- Numerical stability (avoid overflow in variance)\n\nOptimizations:\n- Vectorized loads/stores (128-bit per thread)\n- Warp-level reduction for statistics\n- Online variance computation",
+      "reference_impl": "benchmarks/normalization/efficient_layernorm.py",
+      "baseline_impl": "benchmarks/normalization/pytorch_layernorm.py",
+      "test_configs": [
+        {
+          "name": "bert_base",
+          "batch_size": 8,
+          "seq_len": 512,
+          "hidden_dim": 768,
+          "eps": 1e-5,
+          "dtype": "float16"
+        },
+        {
+          "name": "gpt2_medium",
+          "batch_size": 16,
+          "seq_len": 1024,
+          "hidden_dim": 1024,
+          "eps": 1e-5,
+          "dtype": "float16"
+        }
+      ],
+      "metrics": {
+        "correctness_threshold": 1e-5,
+        "speedup_target": 1.3,
+        "bandwidth_utilization_target": 0.7
+      }
+    },
+    {
+      "problem_id": "level_4_005",
+      "name": "Block-Sparse Attention",
+      "category": "attention",
+      "difficulty": "hard",
+      "description": "Implement block-sparse attention for long sequences",
+      "prompt": "Write a block-sparse attention kernel in Triton with configurable sparsity:\n\n1. Divide sequence into blocks of size 64×64\n2. Apply attention only to specified block patterns:\n   - Local: each token attends to neighbors within block\n   - Strided: attend every k-th block (k=4)\n   - Global: special tokens attend to all positions\n3. Memory complexity: O(N × sqrt(N)) instead of O(N²)\n4. Maintain numerical correctness on attended blocks\n\nRequirements:\n- Support sequences up to 8192 tokens\n- Block size: 64 (configurable)\n- Sparsity ratio: ~95% (attend only 5% of positions)\n- FP16 precision\n- 10× speedup over dense attention at seq_len=8192\n\nSparsity pattern format:\n- block_mask: boolean tensor [num_blocks, num_blocks]\n- True = attend, False = skip",
+      "reference_impl": "benchmarks/attention/sparse_attention.py",
+      "baseline_impl": "benchmarks/attention/standard_pytorch.py",
+      "test_configs": [
+        {
+          "name": "medium_sparse",
+          "batch_size": 1,
+          "num_heads": 8,
+          "seq_len": 4096,
+          "head_dim": 64,
+          "block_size": 64,
+          "sparsity": 0.95,
+          "dtype": "float16"
+        },
+        {
+          "name": "long_sparse",
+          "batch_size": 2,
+          "num_heads": 16,
+          "seq_len": 8192,
+          "head_dim": 64,
+          "block_size": 64,
+          "sparsity": 0.95,
+          "dtype": "float16"
+        }
+      ],
+      "metrics": {
+        "correctness_threshold": 0.001,
+        "speedup_target": 10.0,
+        "memory_reduction_target": 0.1
+      }
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 """
 PyTorch matmul implementation using cuBLAS backend.
 """
+
 import torch
 
 
@@ -11,11 +12,11 @@ def pytorch_matmul(
     """
     Standard PyTorch matrix multiplication.
     Uses cuBLAS for GPU operations.
-    
+
     Args:
         a: Matrix A of shape [M, K] or [batch, M, K]
         b: Matrix B of shape [K, N] or [batch, K, N]
-    
+
     Returns:
         Result C = A @ B of shape [M, N] or [batch, M, N]
     """

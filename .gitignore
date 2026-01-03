@@ -12,3 +12,5 @@ results/*.json
 results/*.parquet
 results/*.png
 *.log
+#.claude/settings.json
+results/kernelbench/

@@ -159,3 +159,39 @@ pip install flash-attn --no-build-isolation
 ### torch.compile Errors
 - Ensure PyTorch 2.2+ is installed
 - Try with `TORCH_COMPILE_DEBUG=1` for diagnostics
+
+## KernelBench Integration
+
+This benchmark suite can be used alongside [KernelBench](https://github.com/ScalingIntelligence/KernelBench) for LLM-generated kernel evaluation.
+
+### Setup
+```bash
+# Clone KernelBench separately
+git clone https://github.com/ScalingIntelligence/KernelBench.git ~/KernelBench
+cd ~/KernelBench
+pip install -e .
+
+# Set API keys for LLM generation
+cp .env.example .env
+# Edit .env with ANTHROPIC_API_KEY, OPENAI_API_KEY, etc.
+```
+
+### Run KernelBench Evaluation
+```bash
+# Generate LLM solutions for Level 1 problems
+cd ~/KernelBench
+source .env
+python scripts/generate_samples.py \
+    run_name=my_run level=1 \
+    dataset_src=huggingface backend=triton \
+    server_type=anthropic model_name=anthropic/claude-sonnet-4-20250514
+
+# Evaluate generated kernels
+python scripts/eval_from_generations.py \
+    run_name=my_run level=1 num_gpu_devices=1
+```
+
+### Custom Kernels
+Our custom implementations can be compared against KernelBench baselines:
+- `benchmarks/attention/triton_flash_attn.py` - Custom Triton Flash Attention
+- `benchmarks/gemm/triton_gemm.py` - Custom Triton GEMM

@@ -2,11 +2,13 @@
 Flash Attention 2 implementation using the flash-attn package.
 IO-aware tiling with O(N) memory complexity.
 """
+
 import torch
 
 # Try to import flash_attn
 try:
     from flash_attn import flash_attn_func
+
     FLASH_ATTN_AVAILABLE = True
 except ImportError:
     FLASH_ATTN_AVAILABLE = False
@@ -22,17 +24,17 @@ def flash_attention_2(
 ) -> torch.Tensor:
     """
     Flash Attention 2 implementation.
-    
+
     Note: flash_attn expects input shape [batch, seq_len, num_heads, head_dim]
     but our interface uses [batch, num_heads, seq_len, head_dim]
-    
+
     Args:
         query: [batch, num_heads, seq_len, head_dim]
         key: [batch, num_heads, seq_len, head_dim]
         value: [batch, num_heads, seq_len, head_dim]
         scale: Scaling factor (default: 1/sqrt(head_dim))
         causal: Whether to apply causal masking
-    
+
     Returns:
         Attention output: [batch, num_heads, seq_len, head_dim]
     """
@@ -41,23 +43,23 @@ def flash_attention_2(
             "flash-attn is not installed. "
             "Install with: pip install flash-attn --no-build-isolation"
         )
-    
+
     # Transpose from [B, H, S, D] to [B, S, H, D] for flash_attn
     query = query.transpose(1, 2)
     key = key.transpose(1, 2)
     value = value.transpose(1, 2)
-    
+
     # flash_attn_func handles scale internally if not provided
     softmax_scale = scale
-    
+
     output = flash_attn_func(
         query,
-        key, 
+        key,
         value,
         softmax_scale=softmax_scale,
         causal=causal,
     )
-    
+
     # Transpose back to [B, H, S, D]
     return output.transpose(1, 2)
 

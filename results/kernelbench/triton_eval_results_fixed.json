@@ -1,0 +1,1817 @@
+{
+    "1": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.755371",
+                    "0.751099",
+                    "0.751831",
+                    "0.747314",
+                    "0.750610"
+                ],
+                "avg_difference": [
+                    "0.694531",
+                    "0.694716",
+                    "0.694237",
+                    "0.694408",
+                    "0.694286"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "2": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "1.529053",
+                    "1.529297",
+                    "1.528809",
+                    "1.533936",
+                    "1.530762"
+                ],
+                "avg_difference": [
+                    "1.446136",
+                    "1.446587",
+                    "1.445524",
+                    "1.446125",
+                    "1.445867"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "3": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "Cannot call @triton.jit'd outside of the scope of a kernel",
+                "runtime_error_name": "builtins.RuntimeError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp1mghefkr.py\", line 122, in forward\n    return triton_batched_matmul(A, B)\n  File \"/tmp/tmp1mghefkr.py\", line 84, in triton_batched_matmul\n    tl.cdiv(M, BLOCK_SIZE_M),\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 868, in __call__\n    raise RuntimeError(\"Cannot call @triton.jit'd outside of the scope of a kernel\")\nRuntimeError: Cannot call @triton.jit'd outside of the scope of a kernel\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "4": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "2044.515625",
+                    "2042.984375",
+                    "2043.437500",
+                    "2044.156250",
+                    "2045.640625"
+                ],
+                "avg_difference": [
+                    "2038.284668",
+                    "2037.314941",
+                    "2037.718872",
+                    "2038.839600",
+                    "2038.063232"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "5": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "6": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "556.304688",
+                    "556.335938",
+                    "556.031250",
+                    "555.968750",
+                    "556.367188"
+                ],
+                "avg_difference": [
+                    "553.110596",
+                    "553.076294",
+                    "553.063599",
+                    "553.135864",
+                    "553.083496"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "7": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.018642",
+                    "0.019625",
+                    "0.019033",
+                    "0.018597",
+                    "0.019011"
+                ],
+                "avg_difference": [
+                    "0.010429",
+                    "0.010419",
+                    "0.010413",
+                    "0.010419",
+                    "0.010409"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "8": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.548523",
+                    "0.550781",
+                    "0.541809",
+                    "0.546753",
+                    "0.540649"
+                ],
+                "avg_difference": [
+                    "0.495891",
+                    "0.495962",
+                    "0.495639",
+                    "0.495916",
+                    "0.495781"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "9": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.011739",
+                    "0.011278",
+                    "0.011306",
+                    "0.011335",
+                    "0.011762"
+                ],
+                "avg_difference": [
+                    "0.005215",
+                    "0.005207",
+                    "0.005208",
+                    "0.005207",
+                    "0.005205"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "10": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.378784",
+                    "0.377869",
+                    "0.379333",
+                    "0.377563",
+                    "0.376343"
+                ],
+                "avg_difference": [
+                    "0.340208",
+                    "0.340206",
+                    "0.339800",
+                    "0.339962",
+                    "0.340087"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "11": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "Triton Error [CUDA]: invalid argument",
+                "runtime_error_name": "builtins.RuntimeError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpeeqyibrv.py\", line 116, in forward\n    return triton_tensor_matrix_mul(A, B)\n  File \"/tmp/tmpeeqyibrv.py\", line 92, in triton_tensor_matrix_mul\n    tensor_matrix_mul_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 757, in run\n    kernel.run(grid_0, grid_1, grid_2, stream, kernel.function, kernel.packed_metadata, launch_metadata,\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/backends/nvidia/driver.py\", line 712, in __call__\n    self.launch(gridX, gridY, gridZ, stream, function, self.launch_cooperative_grid, self.launch_pdl,\nRuntimeError: Triton Error [CUDA]: invalid argument\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "12": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "13": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.789551",
+                    "0.789062",
+                    "0.783447",
+                    "0.788208",
+                    "0.792847"
+                ],
+                "avg_difference": [
+                    "0.741655",
+                    "0.741966",
+                    "0.741542",
+                    "0.741556",
+                    "0.741442"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "14": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.722412",
+                    "0.730347",
+                    "0.734009",
+                    "0.717285",
+                    "0.729370"
+                ],
+                "avg_difference": [
+                    "0.113658",
+                    "0.113732",
+                    "0.113604",
+                    "0.113628",
+                    "0.113606"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "15": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.729614",
+                    "0.726440",
+                    "0.724731",
+                    "0.723267",
+                    "0.723755"
+                ],
+                "avg_difference": [
+                    "0.113663",
+                    "0.113647",
+                    "0.113625",
+                    "0.113623",
+                    "0.113623"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "16": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 39:23:\n    offs_k = tl.arange(0, BLOCK_SIZE_K)\n    a_ptrs = a_ptr + (offs_k[:, None] * stride_ak + offs_am[None, :] * stride_am)\n    b_ptrs = b_ptr + (offs_k[:, None] * stride_bk + offs_bn[None,...",
+                "runtime_error_name": "triton.compiler.errors.CompilationError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/language/core.py\", line 43, in wrapper\n    return fn(*args, **kwargs)\nTypeError: dot() got an unexpected keyword argument 'trans_a'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpdk5dyfgs.py\", line 98, in forward\n    return triton_matmul(A, B)\n  File \"/tmp/tmpdk5dyfgs.py\", line 69, in triton_matmul\n    matmul_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.CompilationError: at 39:23:\n    offs_k = tl.arange(0, BLOCK_SIZE_K)\n    a_ptrs = a_ptr + (offs_k[:, None] * stride_ak + offs_am[None, :] * stride_am)\n    b_ptrs = b_ptr + (offs_k[:, None] * stride_bk + offs_bn[None, :] * stride_bn)\n\n    # Initialize the accumulator.\n    accumulator = tl.zeros((BLOCK_SIZE_M, BLOCK_SIZE_N), dtype=tl.float32)\n    for k in range(0, tl.cdiv(K, BLOCK_SIZE_K)):\n        # Load the next block of A and B.\n        a = tl.load(a_ptrs, mask=offs_k[:, None] < K - k * BLOCK_SIZE_K, other=0.0)\n        b = tl.load(b_ptrs, mask=offs_k[:, None] < K - k * BLOCK_SIZE_K, other=0.0)\n        # We accumulate along the K dimension.\n        accumulator += tl.dot(a, b, trans_a=True)\n                       ^\ndot() got an unexpected keyword argument 'trans_a'\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "17": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "1.529053",
+                    "1.530029",
+                    "1.526123",
+                    "1.531738",
+                    "1.525391"
+                ],
+                "avg_difference": [
+                    "1.446130",
+                    "1.446584",
+                    "1.445514",
+                    "1.446127",
+                    "1.445858"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "18": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "1.533936",
+                    "1.525879",
+                    "1.528809",
+                    "1.525146",
+                    "1.523438"
+                ],
+                "avg_difference": [
+                    "1.446177",
+                    "1.446642",
+                    "1.445558",
+                    "1.446154",
+                    "1.445883"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "19": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "20": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "21": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "22": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.015562",
+                    "0.015562",
+                    "0.015562",
+                    "0.015562",
+                    "0.015562"
+                ],
+                "avg_difference": [
+                    "0.001638",
+                    "0.001638",
+                    "0.001638",
+                    "0.001638",
+                    "0.001638"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "23": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "24": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "25": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "26": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 31:15:\n    # Compute x^3\n    x_cubed = x * x * x\n\n    # Compute the argument for tanh\n    tanh_arg = sqrt_2_over_pi * (x + coeff * x_cubed)\n\n    # Compute tanh using the identity: tanh(x) = (exp...",
+                "runtime_error_name": "triton.compiler.errors.CompilationError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpmicq4ddc.py\", line 85, in forward\n    return triton_gelu(x)\n  File \"/tmp/tmpmicq4ddc.py\", line 64, in triton_gelu\n    gelu_kernel[grid](x, out, n_elements, BLOCK_SIZE=BLOCK_SIZE)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.CompilationError: at 31:15:\n    # Compute x^3\n    x_cubed = x * x * x\n\n    # Compute the argument for tanh\n    tanh_arg = sqrt_2_over_pi * (x + coeff * x_cubed)\n\n    # Compute tanh using the identity: tanh(x) = (exp(2x) - 1) / (exp(2x) + 1)\n    # For numerical stability, we use: tanh(x) = (1 - exp(-2x)) / (1 + exp(-2x)) when x > 0\n    # and tanh(x) = (exp(2x) - 1) / (exp(2x) + 1) when x <= 0\n\n    # Use the built-in tanh function for simplicity and accuracy\n    tanh_val = tl.math.tanh(tanh_arg)\n               ^\nAttributeError(\"module 'triton.language.math' has no attribute 'tanh'\")\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "27": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "28": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "29": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "30": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "31": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "32": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "33": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "34": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "35": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "37": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 16:10:\n    n_elements,\n    BLOCK_SIZE: tl.constexpr,\n):\n    block_start = tl.program_id(0) * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < n_elements\n\n    ...",
+                "runtime_error_name": "triton.compiler.errors.CompilationError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpm5u8tzfx.py\", line 208, in forward\n    return optimized_triton_frobenius_norm(x)\n  File \"/tmp/tmpm5u8tzfx.py\", line 168, in optimized_triton_frobenius_norm\n    elementwise_div_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.CompilationError: at 16:10:\n    n_elements,\n    BLOCK_SIZE: tl.constexpr,\n):\n    block_start = tl.program_id(0) * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < n_elements\n\n    # Load input\n    x = tl.load(x_ptr + offsets, mask=mask, other=0.0)\n\n    # Divide by norm\n    out = x / divisor\n          ^\nIncompatibleTypeErrorImpl('invalid operands of type pointer<fp32> and triton.language.float32')\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "38": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "39": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "40": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "41": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 40:19:\n        for out_pos in range(block_start, block_end):\n            # Calculate input window start position\n            input_start = out_pos * stride - padding\n\n            max_val = -floa...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp8xs5l3tw.py\", line 135, in forward\n    return triton_maxpool1d(x, self.kernel_size, self.stride, self.padding, self.dilation)\n  File \"/tmp/tmp8xs5l3tw.py\", line 75, in triton_maxpool1d\n    maxpool1d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 40:19:\n        for out_pos in range(block_start, block_end):\n            # Calculate input window start position\n            input_start = out_pos * stride - padding\n\n            max_val = -float('inf')\n\n            # Iterate through the kernel window\n            for k in range(kernel_size):\n                input_pos = input_start + k * dilation\n\n                # Check bounds\n                if 0 <= input_pos < input_length:\n                   ^\nsimultaneous multiple comparison is not supported\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "42": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 30:12:\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * channels * output_height * output_width\n\n    # Each program handles BLOCK_SIZE elements\n...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp5zuwrhec.py\", line 143, in forward\n    return triton_maxpool2d(x, self.kernel_size, self.stride, self.padding, self.dilation)\n  File \"/tmp/tmp5zuwrhec.py\", line 94, in triton_maxpool2d\n    maxpool2d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 30:12:\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * channels * output_height * output_width\n\n    # Each program handles BLOCK_SIZE elements\n    start_idx = pid * BLOCK_SIZE\n    offsets = start_idx + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # For each output element, find the corresponding input region and compute max\n    for i in range(BLOCK_SIZE):\n        if start_idx + i >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "43": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 27:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * channels * output_d * output_h * output_w\n\n    if pid * BLOCK_SIZE >= total_output_elem...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpl_faqqkm.py\", line 183, in forward\n    return triton_maxpool3d(x, self.kernel_size, self.stride, self.padding, self.dilation)\n  File \"/tmp/tmpl_faqqkm.py\", line 124, in triton_maxpool3d\n    maxpool3d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 27:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * channels * output_d * output_h * output_w\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Process BLOCK_SIZE elements starting from pid * BLOCK_SIZE\n    for i in range(BLOCK_SIZE):\n        idx = pid * BLOCK_SIZE + i\n        if idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "44": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "0.481463",
+                    "0.474477",
+                    "0.472257",
+                    "0.477252",
+                    "0.488971"
+                ],
+                "avg_difference": [
+                    "0.000019",
+                    "0.000019",
+                    "0.000019",
+                    "0.000019",
+                    "0.000019"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "45": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 28:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_elemen...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp06mjjgtg.py\", line 150, in forward\n    return triton_avgpool2d(x, self.kernel_size, self.stride, self.padding)\n  File \"/tmp/tmp06mjjgtg.py\", line 104, in triton_avgpool2d\n    avgpool2d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 28:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Process BLOCK_SIZE elements starting from pid * BLOCK_SIZE\n    for i in range(BLOCK_SIZE):\n        idx = pid * BLOCK_SIZE + i\n        if idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "46": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 26:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * channels * output_depth * output_height * output_width\n\n    if pid * BLOCK_SIZE >= tota...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpipdsbra_.py\", line 154, in forward\n    return triton_avgpool3d(x, self.kernel_size, self.stride, self.padding)\n  File \"/tmp/tmpipdsbra_.py\", line 110, in triton_avgpool3d\n    avgpool3d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 26:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * channels * output_depth * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Process BLOCK_SIZE elements starting from pid * BLOCK_SIZE\n    for i in range(BLOCK_SIZE):\n        idx = pid * BLOCK_SIZE + i\n        if idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "47": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 24:4:\n    batch_idx = pid // remaining_dim_size\n    remaining_idx = pid % remaining_dim_size\n\n    # Early exit if we're out of bounds\n    if batch_idx >= batch_size:\n        return\n\n    # Initia...",
+                "runtime_error_name": "triton.compiler.errors.CompilationError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpk5ycvdjx.py\", line 121, in forward\n    return triton_sum_reduction(x, dim=self.dim, keepdim=True)\n  File \"/tmp/tmpk5ycvdjx.py\", line 86, in triton_sum_reduction\n    sum_reduction_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.CompilationError: at 24:4:\n    batch_idx = pid // remaining_dim_size\n    remaining_idx = pid % remaining_dim_size\n\n    # Early exit if we're out of bounds\n    if batch_idx >= batch_size:\n        return\n\n    # Initialize accumulator\n    acc = 0.0\n\n    # Sum over the reduction dimension in blocks\n    for block_start in range(0, reduce_dim_size, BLOCK_SIZE):\n    ^\nAssertionError(\"Loop-carried variable acc has initial type fp32 but is re-assigned to <['1'], fp32> in loop! Please make sure that the type stays consistent.\")\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "48": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "49": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "50": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "3.171275",
+                    "3.179865",
+                    "3.115416",
+                    "3.130831",
+                    "3.088274"
+                ],
+                "avg_difference": [
+                    "0.534016",
+                    "0.533957",
+                    "0.533855",
+                    "0.533992",
+                    "0.533949"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "51": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "52": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "53": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "54": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 34:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate output indices\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n  ...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp6mtxz1yz.py\", line 170, in forward\n    output = triton_conv3d(\n  File \"/tmp/tmp6mtxz1yz.py\", line 126, in triton_conv3d\n    conv3d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 34:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate output indices\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # For each offset, calculate the 5D indices\n    for i in range(BLOCK_SIZE):\n        if block_start + i >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "55": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "2.733661",
+                    "2.749009",
+                    "2.748509",
+                    "2.717437",
+                    "2.806095"
+                ],
+                "avg_difference": [
+                    "0.271445",
+                    "0.332890",
+                    "0.189626",
+                    "0.189618",
+                    "0.189636"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "56": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 30:16:\n    dilation_h,\n    dilation_w,\n    groups,\n    has_bias: tl.constexpr,\n    BLOCK_SIZE_OUT: tl.constexpr,\n    BLOCK_SIZE_IN: tl.constexpr,\n):\n    # Get program IDs\n    pid_batch = tl.prog...",
+                "runtime_error_name": "triton.compiler.errors.CompilationError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/language/core.py\", line 43, in wrapper\n    return fn(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/language/core.py\", line 1614, in program_id\n    return _semantic.program_id(axis)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/language/semantic.py\", line 40, in program_id\n    raise ValueError(f\"program_id axis must be 0, 1, or 2 but got {axis}\")\nValueError: program_id axis must be 0, 1, or 2 but got 3\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpg4n3tvby.py\", line 184, in forward\n    return triton_conv2d(x, self.weight, self.bias, self.stride, self.padding, self.dilation, self.groups)\n  File \"/tmp/tmpg4n3tvby.py\", line 128, in triton_conv2d\n    conv2d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.CompilationError: at 30:16:\n    dilation_h,\n    dilation_w,\n    groups,\n    has_bias: tl.constexpr,\n    BLOCK_SIZE_OUT: tl.constexpr,\n    BLOCK_SIZE_IN: tl.constexpr,\n):\n    # Get program IDs\n    pid_batch = tl.program_id(0)\n    pid_out_h = tl.program_id(1)\n    pid_out_w = tl.program_id(2)\n    pid_out_c = tl.program_id(3)\n                ^\nprogram_id axis must be 0, 1, or 2 but got 3\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "57": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 36:12:\n        return\n\n    # Calculate output indices\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # Fo...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpuxgniq96.py\", line 175, in forward\n    output = triton_conv_transpose2d(\n  File \"/tmp/tmpuxgniq96.py\", line 113, in triton_conv_transpose2d\n    conv_transpose2d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 36:12:\n        return\n\n    # Calculate output indices\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # For each offset, calculate the corresponding batch, channel, height, width\n    for i in range(BLOCK_SIZE):\n        offset = block_start + i\n        if offset >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "58": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 34:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate indices for this block\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpneizzz1c.py\", line 186, in forward\n    output = triton_conv_transpose3d(x, self.weight, self.stride, self.padding,\n  File \"/tmp/tmpneizzz1c.py\", line 134, in triton_conv_transpose3d\n    conv_transpose3d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 34:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate indices for this block\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # For each output element, calculate its contribution\n    for i in range(BLOCK_SIZE):\n        if block_start + i >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "59": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 42:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate indices for this block\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpef_2y2bj.py\", line 192, in forward\n    output = triton_conv3d(\n  File \"/tmp/tmpef_2y2bj.py\", line 135, in triton_conv3d\n    conv3d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 42:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate indices for this block\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # For each offset, calculate the 5D indices\n    for i in range(BLOCK_SIZE):\n        if block_start + i >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "60": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 32:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * out_channels * output_d * output_h * output_w\n\n    if pid * BLOCK_SIZE >= total_output_...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp60tmrc_4.py\", line 183, in forward\n    return triton_conv3d(x, self.weight, self.bias, self.stride, self.padding, self.dilation, self.groups)\n  File \"/tmp/tmp60tmrc_4.py\", line 133, in triton_conv3d\n    conv3d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 32:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * out_channels * output_d * output_h * output_w\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Process BLOCK_SIZE elements starting from pid * BLOCK_SIZE\n    for i in range(BLOCK_SIZE):\n        idx = pid * BLOCK_SIZE + i\n        if idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "61": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 34:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate output indices\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n  ...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpjxoc4_5m.py\", line 166, in forward\n    output = triton_conv_transpose3d(\n  File \"/tmp/tmpjxoc4_5m.py\", line 127, in triton_conv_transpose3d\n    conv_transpose3d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 34:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate output indices\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # For each offset, calculate the 5D indices\n    for i in range(BLOCK_SIZE):\n        if block_start + i >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "62": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 38:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * out_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_el...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmphick34k7.py\", line 172, in forward\n    return triton_conv2d(x, self.weight, self.bias, self.stride, self.padding, self.dilation, self.groups)\n  File \"/tmp/tmphick34k7.py\", line 124, in triton_conv2d\n    conv2d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 38:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * out_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate batch, output channel, output height, output width indices\n    for idx in range(BLOCK_SIZE):\n        element_idx = pid * BLOCK_SIZE + idx\n        if element_idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "63": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "Triton Error [CUDA]: invalid argument",
+                "runtime_error_name": "builtins.RuntimeError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpn_85l_ae.py\", line 142, in forward\n    output = triton_conv2d(x, self.weight, self.stride, self.padding, self.dilation, self.groups)\n  File \"/tmp/tmpn_85l_ae.py\", line 100, in triton_conv2d\n    conv2d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 757, in run\n    kernel.run(grid_0, grid_1, grid_2, stream, kernel.function, kernel.packed_metadata, launch_metadata,\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/backends/nvidia/driver.py\", line 712, in __call__\n    self.launch(gridX, gridY, gridZ, stream, function, self.launch_cooperative_grid, self.launch_pdl,\nRuntimeError: Triton Error [CUDA]: invalid argument\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "64": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "Triton Error [CUDA]: invalid argument",
+                "runtime_error_name": "builtins.RuntimeError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpcotefizp.py\", line 134, in forward\n    output = triton_conv_transpose_1d(\n  File \"/tmp/tmpcotefizp.py\", line 91, in triton_conv_transpose_1d\n    conv_transpose_1d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 757, in run\n    kernel.run(grid_0, grid_1, grid_2, stream, kernel.function, kernel.packed_metadata, launch_metadata,\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/backends/nvidia/driver.py\", line 712, in __call__\n    self.launch(gridX, gridY, gridZ, stream, function, self.launch_cooperative_grid, self.launch_pdl,\nRuntimeError: Triton Error [CUDA]: invalid argument\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "65": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "Triton Error [CUDA]: invalid argument",
+                "runtime_error_name": "builtins.RuntimeError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp6qa_svi5.py\", line 152, in forward\n    output = triton_conv_transpose2d(x, self.weight, self.stride, self.padding, self.output_padding, self.groups)\n  File \"/tmp/tmp6qa_svi5.py\", line 109, in triton_conv_transpose2d\n    conv_transpose2d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 757, in run\n    kernel.run(grid_0, grid_1, grid_2, stream, kernel.function, kernel.packed_metadata, launch_metadata,\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/backends/nvidia/driver.py\", line 712, in __call__\n    self.launch(gridX, gridY, gridZ, stream, function, self.launch_cooperative_grid, self.launch_pdl,\nRuntimeError: Triton Error [CUDA]: invalid argument\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "66": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 32:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * out_channels * output_depth * output_height * output_width\n\n    if pid * BLOCK_SIZE >= ...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpl2w2aeca.py\", line 198, in forward\n    return triton_conv3d(\n  File \"/tmp/tmpl2w2aeca.py\", line 138, in triton_conv3d\n    conv3d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 32:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * out_channels * output_depth * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Process BLOCK_SIZE elements starting from pid * BLOCK_SIZE\n    for i in range(BLOCK_SIZE):\n        elem_idx = pid * BLOCK_SIZE + i\n        if elem_idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "67": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "3.710224",
+                    "3.718821",
+                    "3.869883",
+                    "3.790249",
+                    "3.681152"
+                ],
+                "avg_difference": [
+                    "0.533382",
+                    "0.533409",
+                    "0.533400",
+                    "0.533392",
+                    "0.533387"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "68": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 34:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate indices for this block\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpzirxjqxe.py\", line 167, in forward\n    output = triton_conv_transpose3d(x, self.weight, self.stride, self.padding, self.output_padding, self.groups)\n  File \"/tmp/tmpzirxjqxe.py\", line 128, in triton_conv_transpose3d\n    conv_transpose3d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 34:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate indices for this block\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # For each offset, calculate the 5D coordinates\n    for i in range(BLOCK_SIZE):\n        if block_start + i >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "69": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "3.201560",
+                    "3.082381",
+                    "3.261118",
+                    "3.144936",
+                    "3.217036"
+                ],
+                "avg_difference": [
+                    "0.505106",
+                    "0.505095",
+                    "0.505070",
+                    "0.505096",
+                    "0.505077"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "70": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 35:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate output indices\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n  ...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmplbvk43ls.py\", line 164, in forward\n    output = triton_conv_transpose3d(\n  File \"/tmp/tmplbvk43ls.py\", line 122, in triton_conv_transpose3d\n    conv_transpose3d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 35:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate output indices\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # For each offset, calculate the 5D indices\n    for i in range(BLOCK_SIZE):\n        if block_start + i >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "71": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "Triton Error [CUDA]: invalid argument",
+                "runtime_error_name": "builtins.RuntimeError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpxjk6jvcv.py\", line 144, in forward\n    output = triton_conv_transpose2d(\n  File \"/tmp/tmpxjk6jvcv.py\", line 99, in triton_conv_transpose2d\n    conv_transpose2d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 757, in run\n    kernel.run(grid_0, grid_1, grid_2, stream, kernel.function, kernel.packed_metadata, launch_metadata,\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/backends/nvidia/driver.py\", line 712, in __call__\n    self.launch(gridX, gridY, gridZ, stream, function, self.launch_cooperative_grid, self.launch_pdl,\nRuntimeError: Triton Error [CUDA]: invalid argument\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "72": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 34:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate indices for this block\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpzooa5aje.py\", line 174, in forward\n    output = triton_conv_transpose3d(x, self.weight, self.stride, self.padding,\n  File \"/tmp/tmpzooa5aje.py\", line 134, in triton_conv_transpose3d\n    conv_transpose3d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 34:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate indices for this block\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # For each output element, compute the convolution\n    for i in range(BLOCK_SIZE):\n        if block_start + i >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "73": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 33:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate output indices\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n  ...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp9bfvnlss.py\", line 154, in forward\n    output = triton_conv_transpose3d(x, self.weight, self.stride, self.padding, self.groups)\n  File \"/tmp/tmp9bfvnlss.py\", line 123, in triton_conv_transpose3d\n    conv_transpose3d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 33:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate output indices\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # For each offset, calculate the 5D indices\n    for i in range(BLOCK_SIZE):\n        if block_start + i >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "74": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 52:12:\n\n    # Convolution computation\n    for ic in range(0, in_channels, BLOCK_SIZE_IC):\n        ic_idx = ic + tl.arange(0, BLOCK_SIZE_IC)\n        ic_mask = ic_idx < in_channels\n\n        for k ...",
+                "runtime_error_name": "triton.compiler.errors.CompilationError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpoy5j5qwg.py\", line 159, in forward\n    return triton_conv_transpose_1d(x, self.weight, self.bias,\n  File \"/tmp/tmpoy5j5qwg.py\", line 113, in triton_conv_transpose_1d\n    conv_transpose_1d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.CompilationError: at 52:12:\n\n    # Convolution computation\n    for ic in range(0, in_channels, BLOCK_SIZE_IC):\n        ic_idx = ic + tl.arange(0, BLOCK_SIZE_IC)\n        ic_mask = ic_idx < in_channels\n\n        for k in range(kernel_size):\n            # Calculate input position for transposed convolution\n            input_pos = (output_pos + padding - k * dilation) // stride\n\n            # Check if input position is valid\n            if input_pos >= 0 and input_pos < input_length and (output_pos + padding - k * dilation) % stride == 0:\n            ^\nAssertionError('initial value for `acc` is of type fp32[constexpr[32], constexpr[32]], but the then block redefines it as fp32[constexpr[32], constexpr[32], constexpr[32]]')\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "75": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "19.752287",
+                    "19.633743",
+                    "19.149858",
+                    "19.300304",
+                    "19.727690"
+                ],
+                "avg_difference": [
+                    "0.277595",
+                    "0.277550",
+                    "0.277501",
+                    "0.277440",
+                    "0.277567"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "76": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "3.797722",
+                    "3.828489",
+                    "3.987299",
+                    "3.716847",
+                    "3.751987"
+                ],
+                "avg_difference": [
+                    "0.533402",
+                    "0.533376",
+                    "0.533403",
+                    "0.533399",
+                    "0.533382"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "77": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_issue": "Output shape mismatch: Expected torch.Size([16, 64, 33, 65, 65]), got torch.Size([16, 32, 33, 65, 65])",
+                "correctness_issue_name": "correctness_issue"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "78": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 35:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * out_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_el...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp9rkvb1jl.py\", line 170, in forward\n    return triton_conv_transpose2d(x, self.weight, self.bias, self.stride, self.padding)\n  File \"/tmp/tmp9rkvb1jl.py\", line 122, in triton_conv_transpose2d\n    conv_transpose2d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 35:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * out_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Process BLOCK_SIZE elements starting from pid * BLOCK_SIZE\n    for i in range(BLOCK_SIZE):\n        idx = pid * BLOCK_SIZE + i\n        if idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "79": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "def conv_transpose_1d_kernel(\n    input_ptr,\n    weight_ptr,\n    output_ptr,\n    bias_ptr,\n    batch_size,\n    in_channels,\n    out_channels,\n    input_length,\n    output_length,\n    kernel_size,\n ...",
+                "runtime_error_name": "triton.compiler.errors.CompilationError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpfokjr5en.py\", line 176, in forward\n    return triton_conv_transpose_1d(x, self.weight, self.bias, self.stride, self.padding, self.dilation)\n  File \"/tmp/tmpfokjr5en.py\", line 130, in triton_conv_transpose_1d\n    conv_transpose_1d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.CompilationError: def conv_transpose_1d_kernel(\n    input_ptr,\n    weight_ptr,\n    output_ptr,\n    bias_ptr,\n    batch_size,\n    in_channels,\n    out_channels,\n    input_length,\n    output_length,\n    kernel_size,\n    stride,\n    padding,\n    dilation,\n    has_bias: tl.constexpr,\n    BLOCK_SIZE_B: tl.constexpr,\n    BLOCK_SIZE_OC: tl.constexpr,\n    BLOCK_SIZE_OL: tl.constexpr,\n):\n    # Get program IDs\n    pid_b = tl.program_id(0)\n    pid_oc = tl.program_id(1)\n    pid_ol = tl.program_id(2)\n\n    # Calculate batch and channel indices\n    batch_start = pid_b * BLOCK_SIZE_B\n    oc_start = pid_oc * BLOCK_SIZE_OC\n    ol_start = pid_ol * BLOCK_SIZE_OL\n\n    batch_offsets = batch_start + tl.arange(0, BLOCK_SIZE_B)\n    oc_offsets = oc_start + tl.arange(0, BLOCK_SIZE_OC)\n    ol_offsets = ol_start + tl.arange(0, BLOCK_SIZE_OL)\n\n    batch_mask = batch_offsets < batch_size\n    oc_mask = oc_offsets < out_channels\n    ol_mask = ol_offsets < output_length\n\n    # Initialize accumulator\n    acc = tl.zeros((BLOCK_SIZE_B, BLOCK_SIZE_OC, BLOCK_SIZE_OL), dtype=tl.float32)\n\n    # Iterate over input channels and kernel positions\n    for ic in range(in_channels):\n        for k in range(kernel_size):\n            # Calculate input position for transposed convolution\n            # For transpose conv: input_pos = (output_pos + padding - k * dilation) / stride\n            input_pos = (ol_offsets[:, None, None] + padding - k * dilation) // stride\n\n            # Check if input position is valid\n            valid_input = (\n                (ol_offsets[:, None, None] + padding - k * dilation) % stride == 0\n            ) & (input_pos >= 0) & (input_pos < input_length)\n\n            # Load input data\n            input_indices = (\n                batch_offsets[None, :, None] * in_channels * input_length +\n                ic * input_length +\n                input_pos\n            )\n\n            input_data = tl.load(\n                input_ptr + input_indices,\n                mask=batch_mask[None, :, None] & valid_input & ol_mask[:, None, None],\n                other=0.0\n            )\n\n            # Load weight data\n            weight_indices = oc_offsets[None, None, :] * in_channels * kernel_size + ic * kernel_size + k\n            weight_data = tl.load(\n                weight_ptr + weight_indices,\n                mask=oc_mask[None, None, :],\n                other=0.0\n            )\n\n            # Accumulate\n            acc += input_data * weight_data\n\n    # Add bias if present\n    if has_bias:\n        bias_data = tl.load(bias_ptr + oc_offsets, mask=oc_mask, other=0.0)\n        acc += bias_data[None, None, :]\n\n    # Store output\n    output_indices = (\n        batch_offsets[:, None, None] * out_channels * output_length +\n        oc_offsets[None, None, :] * output_length +\n        ol_offsets[None, :, None]\n    )\n\n    tl.store(\n        output_ptr + output_indices,\n        acc,\n        mask=batch_mask[:, None, None] & oc_mask[None, None, :] & ol_mask[None, :, None]\n    )\n\nValueError('Cannot make_shape_compatible: incompatible dimensions at index 0: 16 and 128')\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "80": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "3.184927",
+                    "3.445431",
+                    "3.127891",
+                    "3.149719",
+                    "3.184240"
+                ],
+                "avg_difference": [
+                    "0.526000",
+                    "0.525975",
+                    "0.525899",
+                    "0.525949",
+                    "0.525948"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "81": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 33:12:\n\n    # Calculate which output element this thread handles\n    total_output_elements = batch_size * out_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_ele...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp9xbjb5ey.py\", line 170, in forward\n    return triton_conv_transpose2d(x, self.weight, self.bias, self.stride, self.padding, self.dilation)\n  File \"/tmp/tmp9xbjb5ey.py\", line 118, in triton_conv_transpose2d\n    conv_transpose2d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 33:12:\n\n    # Calculate which output element this thread handles\n    total_output_elements = batch_size * out_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Process BLOCK_SIZE elements starting from pid * BLOCK_SIZE\n    for idx in range(BLOCK_SIZE):\n        elem_idx = pid * BLOCK_SIZE + idx\n        if elem_idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "82": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 29:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * in_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_ele...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpxxcb38zh.py\", line 139, in forward\n    output = triton_depthwise_conv2d(x, self.weight, self.stride, self.padding)\n  File \"/tmp/tmpxxcb38zh.py\", line 97, in triton_depthwise_conv2d\n    depthwise_conv2d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 29:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * in_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Process BLOCK_SIZE elements starting from pid * BLOCK_SIZE\n    for i in range(BLOCK_SIZE):\n        idx = pid * BLOCK_SIZE + i\n        if idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "83": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 36:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * in_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_ele...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmprpv9tpmz.py\", line 169, in forward\n    return triton_depthwise_conv2d(\n  File \"/tmp/tmprpv9tpmz.py\", line 117, in triton_depthwise_conv2d\n    depthwise_conv2d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 36:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * in_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Process BLOCK_SIZE elements starting from pid * BLOCK_SIZE\n    for i in range(BLOCK_SIZE):\n        idx = pid * BLOCK_SIZE + i\n        if idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "84": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 35:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate indices for this block\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpno3e09zp.py\", line 162, in forward\n    return triton_depthwise_conv2d(\n  File \"/tmp/tmpno3e09zp.py\", line 112, in triton_depthwise_conv2d\n    depthwise_conv2d_kernel[(grid_size,)](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 35:12:\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Calculate indices for this block\n    block_start = pid * BLOCK_SIZE\n    offsets = block_start + tl.arange(0, BLOCK_SIZE)\n    mask = offsets < total_output_elements\n\n    # Process each element in the block\n    for i in range(BLOCK_SIZE):\n        if block_start + i >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "85": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 36:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * in_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_ele...",
+                "runtime_error_name": "triton.compiler.errors.UnsupportedLanguageConstruct",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmplqx9cuhk.py\", line 164, in forward\n    return triton_depthwise_conv2d(\n  File \"/tmp/tmplqx9cuhk.py\", line 109, in triton_depthwise_conv2d\n    depthwise_conv2d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.UnsupportedLanguageConstruct: at 36:12:\n\n    # Calculate which output element this program handles\n    total_output_elements = batch_size * in_channels * output_height * output_width\n\n    if pid * BLOCK_SIZE >= total_output_elements:\n        return\n\n    # Process BLOCK_SIZE elements\n    for i in range(BLOCK_SIZE):\n        idx = pid * BLOCK_SIZE + i\n        if idx >= total_output_elements:\n            break\n            ^\nunsupported AST node type: Break\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "86": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "max_difference": [
+                    "6.679192",
+                    "6.684767",
+                    "6.544197",
+                    "6.470886",
+                    "6.625010"
+                ],
+                "avg_difference": [
+                    "1.012849",
+                    "1.012824",
+                    "1.012861",
+                    "1.012904",
+                    "1.012838"
+                ],
+                "correctness_issue": "Output mismatch",
+                "correctness_trials": "(0 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "87": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "Triton Error [CUDA]: invalid argument",
+                "runtime_error_name": "builtins.RuntimeError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpbd7qyx7p.py\", line 150, in forward\n    return triton_pointwise_conv2d(x, self.weight, self.bias)\n  File \"/tmp/tmpbd7qyx7p.py\", line 113, in triton_pointwise_conv2d\n    pointwise_conv2d_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 757, in run\n    kernel.run(grid_0, grid_1, grid_2, stream, kernel.function, kernel.packed_metadata, launch_metadata,\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/backends/nvidia/driver.py\", line 712, in __call__\n    self.launch(gridX, gridY, gridZ, stream, function, self.launch_cooperative_grid, self.launch_pdl,\nRuntimeError: Triton Error [CUDA]: invalid argument\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "88": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 33:15:\n    # Compute x^3\n    x_cubed = x * x * x\n\n    # Compute the argument to tanh: sqrt(2/pi) * (x + 0.044715 * x^3)\n    tanh_arg = sqrt_2_over_pi * (x + coeff * x_cubed)\n\n    # Compute tanh ...",
+                "runtime_error_name": "triton.compiler.errors.CompilationError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmp_fiemboq.py\", line 82, in forward\n    return triton_gelu(x)\n  File \"/tmp/tmp_fiemboq.py\", line 69, in triton_gelu\n    gelu_kernel[grid](x, out, n_elements, BLOCK_SIZE=BLOCK_SIZE)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.CompilationError: at 33:15:\n    # Compute x^3\n    x_cubed = x * x * x\n\n    # Compute the argument to tanh: sqrt(2/pi) * (x + 0.044715 * x^3)\n    tanh_arg = sqrt_2_over_pi * (x + coeff * x_cubed)\n\n    # Compute tanh using the identity: tanh(x) = (exp(2x) - 1) / (exp(2x) + 1)\n    # For numerical stability, we use: tanh(x) = (1 - exp(-2x)) / (1 + exp(-2x)) when x > 0\n    # and tanh(x) = (exp(2x) - 1) / (exp(2x) + 1) when x <= 0\n\n    # Use the built-in tanh function\n    tanh_val = tl.math.tanh(tanh_arg)\n               ^\nAttributeError(\"module 'triton.language.math' has no attribute 'tanh'\")\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "89": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 31:56:\n        offsets = i + tl.arange(0, BLOCK_SIZE)\n        mask = offsets < seq_len\n\n        # Load block\n        x_vals = tl.load(x_batch_ptr + offsets, mask=mask, other=0.0)\n\n        # Comp...",
+                "runtime_error_name": "triton.compiler.errors.CompilationError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/language/core.py\", line 43, in wrapper\n    return fn(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/language/core.py\", line 1094, in __getitem__\n    for dim, sl in enumerate(slices):\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/language/core.py\", line 41, in wrapper\n    raise ValueError(\"Did you forget to add @triton.jit ? \"\nValueError: Did you forget to add @triton.jit ? (`_semantic` argument must be provided outside of JIT functions.)\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpttqb5x02.py\", line 140, in forward\n    return triton_cumsum(x, self.dim)\n  File \"/tmp/tmpttqb5x02.py\", line 108, in triton_cumsum\n    cumsum_optimized_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.CompilationError: at 31:56:\n        offsets = i + tl.arange(0, BLOCK_SIZE)\n        mask = offsets < seq_len\n\n        # Load block\n        x_vals = tl.load(x_batch_ptr + offsets, mask=mask, other=0.0)\n\n        # Compute cumsum within block, adding running sum from previous blocks\n        out_vals = tl.zeros([BLOCK_SIZE], dtype=tl.float32)\n\n        for j in range(BLOCK_SIZE):\n            if i + j < seq_len:\n                running_sum += tl.where(j < BLOCK_SIZE, x_vals[j], 0.0)\n                                                        ^\nDid you forget to add @triton.jit ? (`_semantic` argument must be provided outside of JIT functions.)\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "90": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "91": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "92": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_issue": "Output shape mismatch: Expected torch.Size([32767, 32769]), got torch.Size([32768, 32768])",
+                "correctness_issue_name": "correctness_issue"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "93": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "94": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "95": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "\"nll_loss_forward_reduce_cuda_kernel_2d_index\" not implemented for 'Float'",
+                "runtime_error_name": "builtins.NotImplementedError"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "96": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "97": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": false,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "runtime_error": "at 45:18:\n\n    # Load Q for this block\n    q_ptrs = q_base + seq_range[:, None] * stride_qs + d_range[None, :] * stride_qd\n    q = tl.load(q_ptrs, mask=seq_mask[:, None] & d_mask[None, :], other=0....",
+                "runtime_error_name": "triton.compiler.errors.CompilationError",
+                "runtime_error_traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/kernelbench-workspace/KernelBench/src/eval.py\", line 741, in run_and_check_correctness\n    output_new = model_new(*inputs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/tmp/tmpktgmw7rx.py\", line 157, in forward\n    out = triton_flash_attention(Q_fp32, K_fp32, V_fp32)\n  File \"/tmp/tmpktgmw7rx.py\", line 134, in triton_flash_attention\n    flash_attention_kernel[grid](\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n  File \"/home/ubuntu/.local/lib/python3.10/site-packages/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\ntriton.compiler.errors.CompilationError: at 45:18:\n\n    # Load Q for this block\n    q_ptrs = q_base + seq_range[:, None] * stride_qs + d_range[None, :] * stride_qd\n    q = tl.load(q_ptrs, mask=seq_mask[:, None] & d_mask[None, :], other=0.0)\n\n    # Initialize output accumulator and normalization terms\n    acc = tl.zeros([BLOCK_S, BLOCK_D], dtype=tl.float32)\n    l_i = tl.zeros([BLOCK_S], dtype=tl.float32)\n    m_i = tl.full([BLOCK_S], -float('inf'), dtype=tl.float32)\n\n    # Scale factor for attention\n    scale = 1.0 / math.sqrt(D)\n                  ^\nTypeError('must be real number, not tensor')\n"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "98": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "99": [
+        {
+            "sample_id": 0,
+            "compiled": true,
+            "correctness": true,
+            "metadata": {
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0",
+                "correctness_trials": "(5 / 5)"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ],
+    "100": [
+        {
+            "sample_id": 0,
+            "compiled": false,
+            "correctness": false,
+            "metadata": {
+                "cuda_error": "CUDA Error: CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+                "cuda_error_name": "torch.AcceleratorError",
+                "hardware": "NVIDIA H100 PCIe",
+                "device": "cuda:0"
+            },
+            "runtime": -1.0,
+            "runtime_stats": {}
+        }
+    ]
+}
