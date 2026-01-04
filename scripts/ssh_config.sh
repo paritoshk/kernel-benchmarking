@@ -1,9 +1,9 @@
 #!/bin/bash
 # SSH Configuration for H100 Remote
 
-export H100_HOST="ubuntu@209.20.159.47"
-export H100_REMOTE_DIR="~/kernelbench-workspace"
-export LOCAL_DIR="/Users/paritoshkulkarni/kerenelbenchmark_extend"
+export H100_HOST="${H100_HOST:-your-ssh-alias}"  # Configure your SSH alias or user@host
+export H100_REMOTE_DIR="${H100_REMOTE_DIR:-~/kernelbench-workspace}"
+export LOCAL_DIR="${LOCAL_DIR:-$(pwd)}"
 
 # SSH options
 export SSH_OPTS="-o StrictHostKeyChecking=no -o ConnectTimeout=10"

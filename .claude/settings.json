@@ -1,5 +1,4 @@
 {
-    "apiKeyHelper": "grep Anthropic_API_Key .env | cut -d '=' -f2 | tr -d '\"' | tr -d \"'\"",
     "permissions": {
         "deny": [
             "Read(./.env)",

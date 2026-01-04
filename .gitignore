@@ -1,16 +1,31 @@
+# Environment
 .env
+.env.*
+.venv/
+venv/
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
-.pytest_cache/
 *.egg-info/
 dist/
 build/
-.venv/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Lint/Format
+.ruff_cache/
+
+# Results (regenerable)
 results/*.csv
 results/*.json
 results/*.parquet
-results/*.png
 *.log
-#.claude/settings.json
-results/kernelbench/
+
+# OS
+.DS_Store

@@ -3,8 +3,8 @@
 
 set -e
 
-H100_HOST="lambda-kernelbench"
-LOCAL_DIR="/Users/paritoshkulkarni/kerenelbenchmark_extend"
+H100_HOST="${H100_HOST:-your-ssh-alias}"  # Configure your SSH alias
+LOCAL_DIR="${LOCAL_DIR:-$(pwd)}"
 REMOTE_DIR="~/kernelbench-workspace"
 
 echo "Syncing remote → local..."
